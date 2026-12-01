@@ -1,3 +1,9 @@
+## [1.0.15](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.14...v1.0.15) (2026-12-01)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#396](https://github.com/zextras/carbonio-files-public-folder-ui/issues/396)) ([ee8bf8d](https://github.com/zextras/carbonio-files-public-folder-ui/commit/ee8bf8d4f6057c2c39e1ec1fc18aa050daad3280))
+
 ## [1.0.14](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.13...v1.0.14) (2026-11-30)
 
 ### Other changes
