@@ -1,3 +1,9 @@
+## [1.0.16](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.15...v1.0.16) (2026-12-02)
+
+### Other changes
+
+* require Node 24 for development and CI ([#397](https://github.com/zextras/carbonio-files-public-folder-ui/issues/397)) ([35e7f98](https://github.com/zextras/carbonio-files-public-folder-ui/commit/35e7f9860a8ed0079b7b91e4ebfa7f7945db6b8d))
+
 ## [1.0.15](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.14...v1.0.15) (2026-12-01)
 
 ### Other changes
