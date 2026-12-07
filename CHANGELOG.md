@@ -1,3 +1,9 @@
+## [1.0.17](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.16...v1.0.17) (2026-12-07)
+
+### Other changes
+
+* **deps:** update devdependencies (weekly) ([#398](https://github.com/zextras/carbonio-files-public-folder-ui/issues/398)) ([42963b7](https://github.com/zextras/carbonio-files-public-folder-ui/commit/42963b74d856c27b9653926d30e5fba943eb50cc))
+
 ## [1.0.16](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.15...v1.0.16) (2026-12-02)
 
 ### Other changes
