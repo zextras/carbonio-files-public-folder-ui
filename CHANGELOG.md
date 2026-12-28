@@ -1,3 +1,9 @@
+## [1.0.29](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.28...v1.0.29) (2026-12-28)
+
+### Other changes
+
+* **deps:** update dependency @zextras/carbonio-ui-configs to v3.0.35 ([#413](https://github.com/zextras/carbonio-files-public-folder-ui/issues/413)) ([f11d8b5](https://github.com/zextras/carbonio-files-public-folder-ui/commit/f11d8b55cfad76dad7a57fdc0b70cca78ed5b9df))
+
 ## [1.0.28](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.27...v1.0.28) (2026-12-27)
 
 ### Other changes
