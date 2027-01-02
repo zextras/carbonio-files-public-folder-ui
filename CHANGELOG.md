@@ -1,3 +1,9 @@
+## [1.0.31](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.30...v1.0.31) (2027-01-02)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.7.6 ([#415](https://github.com/zextras/carbonio-files-public-folder-ui/issues/415)) ([de7042c](https://github.com/zextras/carbonio-files-public-folder-ui/commit/de7042ca4db8b8e629947dcf7969168764b0cb11))
+
 ## [1.0.30](https://github.com/zextras/carbonio-files-public-folder-ui/compare/v1.0.29...v1.0.30) (2026-12-28)
 
 ### Other changes
